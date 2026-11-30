@@ -13,7 +13,7 @@
 <br/>
 
 <!-- ==================== TECH STACK & TOOLS ==================== -->
-<h3 align="center">⚡ Tech Stack & Tools</h3>
+<h3 align="center"> Tech Stack & Tools</h3>
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -26,7 +26,7 @@
 <br/>
 
 <!-- ==================== TRANSPARENT SKY-BLUE GITHUB STATS ==================== -->
-<h3 align="center">📊 GitHub Statistics</h3>
+<h3 align="center"> GitHub Statistics</h3>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ChastooMatic&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&border_color=38BDF8&hide_border=false" alt="ChastooMatic GitHub Stats" />
