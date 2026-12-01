@@ -30,7 +30,7 @@
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ChastooMatic&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&border_color=38BDF8&hide_border=false&cache_seconds=86400" alt="ChastooMatic GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChastooMatic&layout=compact&theme=transparent&title_color=38BDF8&text_color=C9D1D9&border_color=38BDF8&hide_border=false&cache_seconds=86400" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChastooMatic&layout=compact&theme=transparent&title_color=38BDF8&text_color=C9D1D9&border_color=38BDF8&hide_border=false" alt="Top Languages" />
 </div>
 
 <div align="center">
