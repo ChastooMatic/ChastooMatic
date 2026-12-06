@@ -3,12 +3,10 @@
 
 <br/>
 
-<!-- ==================== TYPING HEADER (DUAL-LAYER) ==================== -->
+<!-- ==================== TYPING HEADER (TERMINAL BOOT) ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=38BDF8&text=CHASTOOMATIC&height=65&fontSize=42&fontAlignY=55&animation=fadeIn" alt="ChastooMatic" />
-  <br/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2200&pause=1000&color=94A3B8&center=true&vCenter=true&width=680&height=40&lines=%2F%2F+Systems+Engineering+%E2%80%A2+Rust+%26+C%2B%2B;%2F%2F+AI+%26+Deep+Learning+%E2%80%A2+Python+%26+PyTorch;%2F%2F+Full-Stack+%26+Cloud+%E2%80%A2+Elysia%2C+SolidJS+%26+AWS;%2F%2F+Game+Dev%2C+3D+%26+Automation+%E2%80%A2+Godot+%26+Blender" alt="Typing Subtitle" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=1300&pause=250&color=38BDF8&center=false&vCenter=true&multiline=true&repeat=true&width=490&height=28&lines=chastoo%40dev%3A~%24+.%2Fboot+--user+ChastooMatic;%5B+OK+%5D+core+%3A%3A+Rust+%7C+C%2B%2B+%7C+Python+%7C+Elixir;%5B+OK+%5D+tech+%3A%3A+PyTorch+%7C+AWS+%7C+Godot+%7C+Blender;%5B+OK+%5D+live+%3A%3A+building+systems%2C+AI+%26+worlds..." alt="Terminal Boot Sequence" />
   </a>
 </div>
 
