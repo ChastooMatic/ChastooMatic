@@ -3,10 +3,10 @@
 
 <br/>
 
-<!-- ==================== TYPING HEADER ==================== -->
+<!-- ==================== TYPING HEADER (SCI-FI HUD) ==================== -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=ChastooMatic;AI+%26+ML+%E2%80%A2+Python+%E2%80%A2+C%2B%2B+%E2%80%A2+3D+%26+Bots" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=700&size=26&duration=2400&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&height=55&lines=%5B+CHASTOOMATIC+%2F%2F+ONLINE+%5D;AI+%26+ML+%E2%80%A2+Systems+%E2%80%A2+Cloud+%E2%80%A2+3D;Rust+%2F%2F+C%2B%2B+%2F%2F+Python+%2F%2F+Elixir;Building+Fast+Systems%2C+Models+%26+Bots" alt="Typing SVG" />
   </a>
 </div>
 
