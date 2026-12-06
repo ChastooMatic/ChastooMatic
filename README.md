@@ -3,12 +3,12 @@
 
 <br/>
 
-<!-- ==================== TYPING HEADER (TERMINAL BOOT) ==================== -->
-<div align="center">
+<!-- ==================== TYPING HEADER (LINUX / SYSTEMD BOOT) ==================== -->
+<p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=1300&pause=250&color=38BDF8&center=false&vCenter=true&multiline=true&repeat=false&width=490&height=28&lines=chastoo%40dev%3A~%24+.%2Fboot+--user+ChastooMatic;%5B+OK+%5D+core+%3A%3A+Rust+%7C+C%2B%2B+%7C+Python+%7C+Elixir;%5B+OK+%5D+tech+%3A%3A+PyTorch+%7C+AWS+%7C+Godot+%7C+Blender;%5B+OK+%5D+live+%3A%3A+building+systems%2C+AI+%26+worlds..." alt="Terminal Boot Sequence" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=1300&pause=250&color=38BDF8&center=false&vCenter=false&multiline=true&repeat=false&width=460&height=120&lines=chastoo%40dev%3A~%24+.%2Fboot+--user+ChastooMatic;%5B+OK+%5D+core+%3A%3A+Rust+%7C+C%2B%2B+%7C+Python+%7C+Elixir;%5B+OK+%5D+tech+%3A%3A+PyTorch+%7C+AWS+%7C+Godot+%7C+Blender;%5B+OK+%5D+live+%3A%3A+building+systems%2C+AI+%26+worlds..." alt="Terminal Boot Sequence" />
   </a>
-</div>
+</p>
 
 <br/>
 
