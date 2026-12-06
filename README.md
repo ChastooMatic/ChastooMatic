@@ -3,10 +3,12 @@
 
 <br/>
 
-<!-- ==================== TYPING HEADER (TERMINAL BOOT) ==================== -->
+<!-- ==================== TYPING HEADER (DUAL-LAYER) ==================== -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=38BDF8&text=CHASTOOMATIC&height=65&fontSize=42&fontAlignY=55&animation=fadeIn" alt="ChastooMatic" />
+  <br/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&multiline=true&width=700&height=115&lines=%3E+sys.init(%22ChastooMatic%22);%3E+stack%3A+Rust+%7C+C%2B%2B+%7C+Python+%7C+PyTorch+%7C+Cloud;%3E+status%3A+building+systems%2C+AI+%26+worlds..." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2200&pause=1000&color=94A3B8&center=true&vCenter=true&width=680&height=40&lines=%2F%2F+Systems+Engineering+%E2%80%A2+Rust+%26+C%2B%2B;%2F%2F+AI+%26+Deep+Learning+%E2%80%A2+Python+%26+PyTorch;%2F%2F+Full-Stack+%26+Cloud+%E2%80%A2+Elysia%2C+SolidJS+%26+AWS;%2F%2F+Game+Dev%2C+3D+%26+Automation+%E2%80%A2+Godot+%26+Blender" alt="Typing Subtitle" />
   </a>
 </div>
 
