@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="1600" height="978" alt="Kiryuu Kikyou full 4169184" src="https://github.com/user-attachments/assets/c5492ca5-71f8-4bab-b06a-4cca1b471f2e" />
+  <img width="3828" height="2552" alt="Kiryuu_Kikyou_cosplay" src="https://github.com/user-attachments/assets/12db86ca-ad34-43a9-ba04-9a591d477116" />
 
 <br/>
 
