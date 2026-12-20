@@ -10,6 +10,14 @@
   </a>
 </div>
 <br/>
+
+<!-- ==================== GITHUB SPONSORS ==================== -->
+<div align="center">
+  <a href="https://github.com/sponsors/ChastooMatic">
+    <img src="https://img.shields.io/badge/Sponsor-ChastooMatic-38BDF8?style=for-the-badge&logo=githubsponsors&logoColor=0D1117&labelColor=161B22" alt="Sponsor ChastooMatic" />
+  </a>
+</div>
+
 <!-- ==================== TECH STACK & TOOLS ==================== -->
 <h3 align="center"> Tech Stack & Tools</h3>
 
