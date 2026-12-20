@@ -19,30 +19,38 @@
 </div>
 
 <!-- ==================== TECH STACK & TOOLS ==================== -->
-<h3 align="center">⚡ Tech Stack & Tools</h3>
+<h3 align="center"> Tech Stack & Tools</h3>
 
 <div align="center">
 
-  <p><b>Languages & Frameworks</b></p>
+  <p><b>Languages</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,python,cpp,java,js,pytorch,flask&perline=6&theme=dark" alt="Languages and Frameworks" />
+    <img src="https://skillicons.dev/icons?i=python,rust,cpp,java,ts,js&perline=6&theme=dark" alt="Languages" />
+  </a>
+
+  <br/><br/>
+
+  <p><b>AI / ML & Frameworks</b></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,flask,solidjs,electron&perline=6&theme=dark" alt="AI/ML and Frameworks" />
   </a>
 
   <br/><br/>
 
   <p><b>Cloud, Databases & DevOps</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,aws,linux,git,gitlab,githubactions&perline=6&theme=dark" alt="Cloud, Databases, and DevOps" />
+    <img src="https://skillicons.dev/icons?i=aws,cloudflare,postgres,mysql,docker,linux,githubactions&perline=7&theme=dark" alt="Cloud, Databases, and DevOps" />
   </a>
 
   <br/><br/>
 
-  <p><b>IDEs, 3D & Bots</b></p>
+  <p><b>Tools, 3D, Game Dev & Bots</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pycharm,vscode,blender,bots&perline=4&theme=dark" alt="IDEs, 3D, and Bots" />
+    <img src="https://skillicons.dev/icons?i=pycharm,vscode,git,gitlab,godot,blender,bots&perline=7&theme=dark" alt="Tools, 3D, Game Dev, and Bots" />
   </a>
 
 </div>
+
 
 
 <!-- ==================== TRANSPARENT SKY-BLUE GITHUB STATS ==================== -->
