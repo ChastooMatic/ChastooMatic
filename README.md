@@ -19,44 +19,31 @@
 </div>
 
 <!-- ==================== TECH STACK & TOOLS ==================== -->
-<h3 align="center"> Tech Stack & Tools</h3>
+<h3 align="center">⚡ Tech Stack & Tools</h3>
 
 <div align="center">
 
-  <p><b>Languages</b></p>
+  <p><b>Languages & Frameworks</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,rust,cpp,cs,java,ts,js,elixir,css&perline=9&theme=dark" alt="Languages" />
-  </a>
-
-  <br/><br/>
-
-  <p><b>Frameworks, Libraries & AI / ML</b></p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,flask,elysia,bun,solidjs,tailwind,electron&perline=9&theme=dark" alt="Frameworks and AI/ML" />
+    <img src="https://skillicons.dev/icons?i=rust,python,cpp,java,js,pytorch,flask&perline=6&theme=dark" alt="Languages and Frameworks" />
   </a>
 
   <br/><br/>
 
   <p><b>Cloud, Databases & DevOps</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,cloudflare,dynamodb,postgres,mysql,redis,docker,linux,githubactions&perline=9&theme=dark" alt="Cloud, Databases, and DevOps" />
+    <img src="https://skillicons.dev/icons?i=mysql,aws,linux,git,gitlab,githubactions&perline=6&theme=dark" alt="Cloud, Databases, and DevOps" />
   </a>
 
   <br/><br/>
 
-  <p><b>IDEs, Version Control & Build Tools</b></p>
+  <p><b>IDEs, 3D & Bots</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,neovim,pycharm,clion,androidstudio,git,gitlab,gradle,cmake&perline=9&theme=dark" alt="IDEs and Build Tools" />
-  </a>
-
-  <br/><br/>
-
-  <p><b>Game Dev, 3D & Bots</b></p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=godot,blender,bots&perline=3&theme=dark" alt="Game Dev, 3D, and Bots" />
+    <img src="https://skillicons.dev/icons?i=pycharm,vscode,blender,bots&perline=4&theme=dark" alt="IDEs, 3D, and Bots" />
   </a>
 
 </div>
+
 
 <!-- ==================== TRANSPARENT SKY-BLUE GITHUB STATS ==================== -->
 <h3 align="center"> GitHub Statistics</h3>
