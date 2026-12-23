@@ -39,7 +39,7 @@
 
   <p><b>Cloud, Databases & DevOps</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,cloudflare,postgres,mysql,docker,linux,githubactions&perline=7&theme=dark" alt="Cloud, Databases, and DevOps" />
+    <img src="https://skillicons.dev/icons?i=aws,cloudflare,dynamodb,postgres,mysql,redis,docker,linux,githubactions&perline=9&theme=dark" alt="Cloud, Databases, and DevOps" />
   </a>
 
   <br/><br/>
