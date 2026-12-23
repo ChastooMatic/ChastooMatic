@@ -25,14 +25,14 @@
 
   <p><b>Languages</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,rust,cpp,java,ts,js&perline=6&theme=dark" alt="Languages" />
+    <img src="https://skillicons.dev/icons?i=python,rust,elixir,cpp,java,ts,js&perline=6&theme=dark" alt="Languages" />
   </a>
 
   <br/><br/>
 
   <p><b>AI / ML & Frameworks</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,flask,solidjs,electron&perline=6&theme=dark" alt="AI/ML and Frameworks" />
+    <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,flask,elysiasolidjs,electron&perline=6&theme=dark" alt="AI/ML and Frameworks" />
   </a>
 
   <br/><br/>
